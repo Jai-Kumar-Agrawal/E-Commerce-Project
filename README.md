@@ -52,14 +52,14 @@ KPI Cards (Revenue, Orders, Profit).
 📷 Dashboard Preview
 ## E-Commerce Dashboard
 
-### 1. E-Commerce Overview
-![E-Commerce Overview](E-Commerce%20Overview.png)
+### 1. Insights
+![Insights](./insights.png)
 
-### 2. E-Commerce Insights
-![E-Commerce Insights](E-Commerce%20insights.png)
+### 2. E-Commerce Overview
+![E-Commerce Overview](./E-Commerce%20Overview.png)
 
-### 3. Insights Dashboard
-![Insights](insights.png)
+### 3. E-Commerce Insights
+![E-Commerce Insights](./E-Commerce%20insights.png)
 📈 Outcome
 
 This project helped improve data analysis skills, understanding of business KPIs, and building interactive dashboards that support real-world decision-making processes.
