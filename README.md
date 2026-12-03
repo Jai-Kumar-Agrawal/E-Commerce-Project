@@ -53,7 +53,7 @@ KPI Cards (Revenue, Orders, Profit).
 ## E-Commerce Dashboard
 
 ### 1. Insights
-![Insights](./insights.png)
+![Insights](./Trends.png)
 
 ### 2. E-Commerce Overview
 ![E-Commerce Overview](./E-Commerce%20Overview.png)
